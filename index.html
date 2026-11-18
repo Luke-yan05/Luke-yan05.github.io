@@ -7,7 +7,7 @@
     <title>Zimu Yan</title>
     <meta
         name="description"
-        content="Zimu Yan's personal website and engineering portfolio."
+        content="Zimu Yan, Computer Engineering student at the University of Washington. Projects, experience, and contact."
     >
 
     <link rel="stylesheet" href="style.css">
@@ -19,6 +19,7 @@
 
         <div class="nav-links">
             <a href="#about">About</a>
+            <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </div>
@@ -26,22 +27,30 @@
 
     <main>
         <section class="hero">
-            <p class="eyebrow">Electrical and Computer Engineering Student</p>
+            <p class="eyebrow">Computer Engineering · University of Washington</p>
 
             <h1>Hi, I'm Zimu.</h1>
 
             <p class="intro">
-                I am a University of Washington student interested in
-                computer engineering, software systems, robotics, and AI.
+                I'm a Computer Engineering student at UW focused on software,
+                robotics, and AI. I've built AI-agent tools and XR analytics as
+                an intern, led a robotics software team for three years, and
+                I'm looking for a Summer 2027 internship.
             </p>
 
             <div class="buttons">
                 <a class="primary-button" href="#projects">View my projects</a>
                 <a class="secondary-button"
-                   href="https://github.com/zimuyan"
+                   href="https://github.com/Luke-yan05"
                    target="_blank"
                    rel="noopener noreferrer">
                     GitHub
+                </a>
+                <a class="secondary-button"
+                   href="https://www.linkedin.com/in/zimu-yan-4300a4332"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
                 </a>
             </div>
         </section>
@@ -50,10 +59,78 @@
             <h2>About Me</h2>
 
             <p>
-                I enjoy building projects that combine hardware and software.
-                My experience includes Java, Python, C/C++, SystemVerilog,
-                FPGA development, data structures, and machine learning.
+                I'm pursuing a B.S. in Computer Engineering at the University
+                of Washington (expected June 2028) and have been on the Dean's
+                List every year. I like building things where hardware and
+                software meet, from FPGA games in SystemVerilog to native iOS
+                apps and robot control code.
             </p>
+
+            <div class="skill-grid">
+                <div>
+                    <h3>Languages</h3>
+                    <p>C++, Python, Java, JavaScript, Swift, SystemVerilog</p>
+                </div>
+                <div>
+                    <h3>Tools</h3>
+                    <p>Git, SQLite, WebKit, AI agents, Unity3D, 3ds Max, CAD</p>
+                </div>
+                <div>
+                    <h3>Coursework</h3>
+                    <p>
+                        Digital Design (FPGA), Hardware/Software Interface,
+                        Data Structures &amp; Parallelism, Database Systems,
+                        Foundations of Computing, Computer Vision, Computer
+                        Graphics, Computer Security
+                    </p>
+                </div>
+                <div>
+                    <h3>Spoken languages</h3>
+                    <p>Mandarin (native), English (fluent)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>AI &amp; XR Engineering Intern</h3>
+                        <span class="date">Aug – Sep 2025</span>
+                    </div>
+                    <p class="org">JingTeng Information Technology</p>
+                    <ul>
+                        <li>Built and deployed Python automation tools using AI agents, optimizing data processing pipelines and improving operational efficiency by 15%.</li>
+                        <li>Integrated AI-driven analytics with XR interfaces to visualize real-time industrial performance data for management.</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>Team Leader, Software Engineer</h3>
+                        <span class="date">2021 – 2024</span>
+                    </div>
+                    <p class="org">DC Knights VEX Robotics</p>
+                    <ul>
+                        <li>Led design and development of the robot software; restructured the codebase and improved system efficiency by 20%.</li>
+                        <li>Coordinated hardware/software integration and optimized sensor data processing for robot responsiveness.</li>
+                        <li>Champion &amp; Excellent Award (2023–24), Finalist &amp; Judges Award (2022–23).</li>
+                    </ul>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>Solution Professional</h3>
+                        <span class="date">Jun – Jul 2021</span>
+                    </div>
+                    <p class="org">Microsoft (China)</p>
+                    <ul>
+                        <li>Collaborated on customized Microsoft Dynamics 365 ERP/CRM solution proposals for more than 10 SMEs and presented solutions to clients.</li>
+                    </ul>
+                </article>
+            </div>
         </section>
 
         <section id="projects">
@@ -61,33 +138,45 @@
 
             <div class="project-grid">
                 <article class="project-card">
-                    <h3>FPGA Blackjack</h3>
+                    <h3>Usage Check</h3>
+                    <p class="tags">Swift · SwiftUI · WebKit · JavaScript</p>
                     <p>
-                        A complete Blackjack game built in SystemVerilog for
-                        the DE1-SoC, including VGA graphics, card generation,
-                        scoring logic, and a finite-state-machine controller.
+                        A native iOS app that tracks remaining Codex and Claude
+                        subscription usage, limits, and reset times in one
+                        dashboard. Isolated WebKit sessions per provider read
+                        usage data without a public API, and credentials never
+                        reach native code. Tested with XCTest and Node suites.
                     </p>
-                    <a href="https://github.com/zimuyan">View project →</a>
+                    <a href="https://github.com/Luke-yan05/usage-check" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>FPGA Blackjack</h3>
+                    <p class="tags">SystemVerilog · DE1-SoC</p>
+                    <p>
+                        A complete Blackjack game for the DE1-SoC FPGA, with
+                        VGA graphics, card generation, scoring logic, and a
+                        finite-state-machine controller.
+                    </p>
                 </article>
 
                 <article class="project-card">
                     <h3>FPGA Frogger</h3>
+                    <p class="tags">SystemVerilog · DE1-SoC</p>
                     <p>
-                        A hardware implementation of Frogger using an LED
-                        matrix, collision detection, randomized traffic, and
+                        A hardware implementation of Frogger on an LED matrix,
+                        with collision detection, randomized traffic, and
                         game-state logic.
                     </p>
-                    <a href="https://github.com/zimuyan">View project →</a>
                 </article>
 
                 <article class="project-card">
-                    <h3>Data Structures</h3>
+                    <h3>Self-Hosted VPN Server</h3>
+                    <p class="tags">Hysteria2 · Linux</p>
                     <p>
-                        Implementations of stacks, queues, trees, heaps, and
-                        other data structures, with attention to correctness
-                        and asymptotic performance.
+                        A personal Hysteria2 VPN server that I deployed and
+                        maintain, with custom client configurations.
                     </p>
-                    <a href="https://github.com/zimuyan">View project →</a>
                 </article>
             </div>
         </section>
@@ -96,9 +185,15 @@
             <h2>Contact</h2>
 
             <p>
-                You can find my work on
-                <a href="https://github.com/zimuyan">GitHub</a>
-                or connect with me through LinkedIn.
+                I'm looking for Summer 2027 internships in software, robotics,
+                and AI. The best way to reach me is by email at
+                <a href="mailto:zimuy@cs.washington.edu">zimuy@cs.washington.edu</a>.
+                You can also find me on
+                <a href="https://www.linkedin.com/in/zimu-yan-4300a4332"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                and
+                <a href="https://github.com/Luke-yan05"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>.
             </p>
         </section>
     </main>
